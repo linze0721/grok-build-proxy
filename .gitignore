@@ -1,0 +1,4 @@
+composer-proxy
+*.exe
+*.test
+*.out
